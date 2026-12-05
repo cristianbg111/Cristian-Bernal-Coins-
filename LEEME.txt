@@ -1,7 +1,9 @@
-V11.4: escala inicial y Auto equivalentes a dos pulsaciones de − de V11.3, velas con separación adaptativa, controles de escala y precio de cabecera sincronizado. Publica todos los archivos descomprimidos en la raíz del sitio. No requiere modificar Firebase.
+V11.4.1: reparación de instalación PWA. Se restablece el enlace al manifiesto y a los iconos en index.html, se actualiza la caché del Service Worker y se mantiene el identificador de instalación. Publica TODOS los archivos en la misma carpeta que la versión anterior, bajo HTTPS. Conserva los datos de Firebase.
 
-CRYPTO MONITOR V11.4 — Cyber Intelligence
+V11.4.1: escala inicial y Auto equivalentes a dos pulsaciones de − de V11.3, velas con separación adaptativa, controles de escala y precio de cabecera sincronizado. Publica todos los archivos descomprimidos en la raíz del sitio. No requiere modificar Firebase.
 
-Publica los cinco archivos index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png en la misma carpeta de GitHub Pages (HTTPS). No necesitas cambiar Firebase: se conserva el documento privado y sus reglas de la V10.2. Exporta una copia antes de actualizar y usa V11.4 en todos tus dispositivos; una versión anterior puede sobrescribir los campos nuevos al sincronizar. El HTML individual funciona sin PWA; el paquete permite instalación según el navegador.
+CRYPTO MONITOR V11.4.1 — Cyber Intelligence
+
+Publica los cinco archivos index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png en la misma carpeta de GitHub Pages (HTTPS). No necesitas cambiar Firebase: se conserva el documento privado y sus reglas de la V10.2. Exporta una copia antes de actualizar y usa V11.4.1 en todos tus dispositivos; una versión anterior puede sobrescribir los campos nuevos al sincronizar. El HTML individual funciona sin PWA; el paquete permite instalación según el navegador.
 
 Solo datos informativos y contabilidad manual. Sin operaciones con exchanges. Precios, noticias, gráficos y sincronización requieren conexión y disponibilidad de las fuentes. Los avisos se comprueban con la app visible, no en segundo plano cerrada. Los nuevos registros usan el mismo límite de tamaño del documento de Firebase. El calendario ofrece enlaces oficiales, no eventos inventados ni un feed integrado. Wake Lock y audio sujetos a permisos del navegador.
